@@ -1,8 +1,8 @@
 # Reinforcement Learning Algorithms (MEPhI 2026)
 
-![RL CI Pipeline](https://github.com)
-![Python](https://shields.io)
-![Gymnasium](https://shields.io)
+![RL CI Pipeline](https://github.com/KseniyaKhitrenko/mephi-rl-2026/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11-blue.svg)
+![Gymnasium](https://img.shields.io/badge/Environment-Gymnasium-green.svg)
 
 Репозиторий с реализацией и исследованием алгоритмов обучения с подкреплением (Reinforcement Learning). Код организован по инженерным стандартам: алгоритмы вынесены из исследовательских ноутбуков в модульную структуру, покрыты юнит-тестами (`pytest`) и проверяются линтером (`ruff`) через CI/CD пайплайн GitHub Actions.
 
