@@ -21,8 +21,13 @@ jobs:
 
       - name: Check code style with Ruff
         run: |
-          ruff check hw1_vi_pi/src hw1_vi_pi/tests --ignore E501
+          ruff check hw1_vi_pi --ignore E501
 
       - name: Run unit tests with Pytest
         run: |
           pytest hw1_vi_pi/tests/ -v
+
+      - name: Build and run Docker container
+        run: |
+          docker build -t rl-solver .
+          docker run --rm rl-solver python hw1_vi_pi/train.py --algo pi --gamma 0.9
