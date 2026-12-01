@@ -32,7 +32,7 @@ def value_iteration(gamma: float = GAMMA, theta: float = 1e-4, verbose: bool = F
                     continue
 
                 action_values = []
-                for _, (dr, dc) in ACTIONS_GW.items():
+                for dr, dc in ACTIONS_GW.values():
                     next_r = max(0, min(GRID_SIZE_GW - 1, r + dr))
                     next_c = max(0, min(GRID_SIZE_GW - 1, c + dc))
 
